@@ -35,3 +35,9 @@ great_expectations/uncommitted/
 .vscode/
 .idea/
 *.swp
+
+# Node / coverage
+node_modules/
+coverage/
+.coverage
+htmlcov/
